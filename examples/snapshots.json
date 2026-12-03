@@ -1,0 +1,65 @@
+{
+    "schema_version": "metrics3.1-real-case-draft-2",
+    "snapshots": [
+      {
+        "snapshot_id": "SNAP_PLACE_SOURCE",
+        "candidate_id": "cand-i0002-05e047ad4b0d2a1fbf3c70e7",
+        "stage": "place",
+        "parent_snapshot_id": null,
+        "parent_missing_reason": "upstream_state_not_recovered",
+        "layout_ref": "ODB_PLACE_SOURCE",
+        "config_ref": "CFG_SOURCE",
+        "implementation_sdc_ref": "SDC_IMPLEMENTATION",
+        "produced_by_run_id": "RUN_I02_SLOT04_PLACE",
+        "identity_basis": "recorded_checkpoint_sha256",
+        "capture_status": "metadata_only",
+        "restorable_from_package": false,
+        "evidence": {
+          "artifact_ref": "LINEAGE",
+          "json_pointer": "/stages/place/0/checkpoint"
+        }
+      },
+      {
+        "snapshot_id": "SNAP_CTS_CHILD",
+        "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+        "stage": "cts",
+        "parent_snapshot_id": "SNAP_PLACE_SOURCE",
+        "layout_ref": "ODB_CTS_CHILD",
+        "config_ref": "CFG_CHILD",
+        "implementation_sdc_ref": "SDC_IMPLEMENTATION",
+        "produced_by_run_id": "RUN_I02_SLOT25_CTS",
+        "identity_basis": "recorded_checkpoint_sha256",
+        "capture_status": "metadata_only",
+        "restorable_from_package": false,
+        "evidence": {
+          "artifact_ref": "LINEAGE",
+          "json_pointer": "/stages/cts/6/checkpoint"
+        }
+      },
+      {
+        "snapshot_id": "SNAP_FINAL_CHILD",
+        "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+        "stage": "final",
+        "parent_snapshot_id": "SNAP_CTS_CHILD",
+        "layout_ref": "ODB_FINAL_CHILD",
+        "parasitics_ref": "SPEF_FINAL_CHILD",
+        "config_ref": "CFG_CHILD",
+        "produced_by_run_id": "RUN_I02_SLOT25_ROUTE_FINISH",
+        "identity_basis": "campaign_iteration_candidate_stage_and_logged_path",
+        "capture_status": "metadata_only_hash_missing",
+        "restorable_from_package": false,
+        "evidence": {
+          "artifact_ref": "REPORT_FINAL",
+          "line_range_1based_inclusive": [
+            27,
+            31
+          ]
+        }
+      }
+    ],
+    "id_assignment": "SNAP identifiers assigned by this adapter; physical facts are referenced to source evidence.",
+    "task_id": "20260730_063712_seed42"
+  }
+  
+  
+  

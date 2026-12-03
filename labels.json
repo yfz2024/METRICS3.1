@@ -1,0 +1,47 @@
+{
+  "largest_report_increment": {
+    "version": "0.1",
+    "scope": "one reported data path",
+    "rule": "max increment; first occurrence on ties",
+    "does_not_assert": "causal bottleneck"
+  },
+  "review_status": [
+    "not_reviewed",
+    "expert_reviewed"
+  ],
+  "expert_event": {
+    "event_type": "expert_advice",
+    "actor_type": "human",
+    "required": [
+      "event_id",
+      "recorded_at",
+      "evidence_refs"
+    ],
+    "recommended": [
+      "advice",
+      "conditions",
+      "proposed_action",
+      "validation_plan",
+      "reviewer_id"
+    ]
+  },
+  "final_checks": {
+    "version": "0.1",
+    "scope": "one final aggregate evaluation with a CP0 view",
+    "rules": {
+      "power_within_reference_limit": "finite power_W <= finite power_base_W",
+      "setup_violation_reported": "finite setup_tns_ns < 0"
+    },
+    "does_not_assert": [
+      "overall_signoff_pass",
+      "causal_improvement",
+      "power_base_is_task_budget"
+    ],
+    "required_evidence": [
+      "power metric",
+      "TNS metric",
+      "power_base.txt"
+    ],
+    "review_status": "not_reviewed"
+  }
+}

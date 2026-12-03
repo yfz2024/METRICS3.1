@@ -1,0 +1,343 @@
+{
+  "task_id": "20260730_063712_seed42",
+  "example_version": "0.1",
+  "evidence_base": "METRICS3.1",
+  "locator_convention": "JSON Pointer 数组从 0 开始，日志行号从 1 开始。",
+  "field_notes": {
+    "available_at": "产生判断所需的最早流程阶段；不表示标签创建时间或原 Agent 实际收到过它。",
+    "usage_scope": "标注可用作回顾性问答的参考答案。",
+    "method": "本次由助手根据归档证据整理，未运行独立标注器。",
+    "annotator_ref": "codex_current_alignment 指本次示例的整理者，与执行 EDA 操作的 actor_type 分开。",
+    "null_versions": "本例未调用独立规则程序，精确模型版本与提示词存档未记录。",
+    "supersedes_annotation_id": "null 为该示例的首版标注。"
+  },
+  "label_schemas": {
+    "execution_status": {
+      "version": "0.1",
+      "definition": "显式非零退出码判为 failed。"
+    },
+    "tns_availability": {
+      "version": "0.1",
+      "definition": "该次运行对应指标记录的 tns 为空，判为 missing。"
+    },
+    "applied_action": {
+      "version": "0.1",
+      "definition": "按继承事件与来源、应用后配置记录实际动作及执行者。人工干预无记录时记 not_recorded。"
+    },
+    "power_constraint": {
+      "version": "0.1",
+      "definition": "CP0 最终总功耗 ≤ 本任务功耗上限为 pass，超过为 fail。"
+    },
+    "setup_timing": {
+      "version": "0.1",
+      "definition": "CP0 最终 setup WNS < 0 ns 为 violated，否则为 met。"
+    },
+    "parameter_effect": {
+      "version": "0.1",
+      "definition": "比较同起点、同最终阶段、同评价条件且仅改变指定参数的运行。缺少对照时 status=insufficient_evidence，label_value 为空。"
+    }
+  },
+  "records": [
+    {
+      "run_id": "RUN_I02_SLOT04_PLACE",
+      "candidate_id": "cand-i0002-05e047ad4b0d2a1fbf3c70e7",
+      "stage": "place",
+      "slot": 4,
+      "raw": {
+        "run_id": 4,
+        "tns": -6829.05,
+        "TNS_EVAL": 6829.05,
+        "tns_source": "cp0_eval",
+        "power": 0.111
+      },
+      "normalized": {
+        "setup_tns_ns": -6.82905,
+        "power_W": 0.111,
+        "execution_status": "succeeded_reported",
+        "exit_code": null,
+        "metric_status": "valid"
+      },
+      "evidence_refs": [
+        "evidence/MET_PLACE_metrics_place_iter2.json#/3",
+        "evidence/MAIN_LOG_experiment_asap7_aes_TNS_EVAL_0730_0637.log#L1058-L1058"
+      ]
+    },
+    {
+      "run_id": "RUN_I02_SLOT25_PLACE_OLD",
+      "candidate_id": "cand-i0002-2dc3b9085251b501144611da",
+      "stage": "place",
+      "slot": 25,
+      "raw": {
+        "run_id": 25,
+        "tns": null,
+        "TNS_EVAL": null,
+        "tns_source": "missing",
+        "power": null
+      },
+      "normalized": {
+        "setup_tns_ns": null,
+        "power_W": null,
+        "execution_status": "failed",
+        "exit_code": 2,
+        "metric_status": "missing"
+      },
+      "evidence_refs": [
+        "evidence/MET_PLACE_metrics_place_iter2.json#/24",
+        "evidence/MAIN_LOG_experiment_asap7_aes_TNS_EVAL_0730_0637.log#L1028-L1079"
+      ]
+    },
+    {
+      "run_id": "RUN_I02_SLOT25_CTS",
+      "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+      "stage": "cts",
+      "slot": 25,
+      "raw": {
+        "run_id": 25,
+        "tns": -6411.33,
+        "TNS_EVAL": 6411.33,
+        "tns_source": "cp0_eval",
+        "power": 0.112
+      },
+      "normalized": {
+        "setup_tns_ns": -6.41133,
+        "power_W": 0.112,
+        "execution_status": "succeeded_reported",
+        "exit_code": null,
+        "metric_status": "valid"
+      },
+      "evidence_refs": [
+        "evidence/MET_CTS_metrics_cts_iter2.json#/24",
+        "evidence/MAIN_LOG_experiment_asap7_aes_TNS_EVAL_0730_0637.log#L1508-L1559"
+      ]
+    },
+    {
+      "run_id": "RUN_I02_SLOT25_ROUTE_FINISH",
+      "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+      "stage": "final",
+      "slot": 25,
+      "raw": {
+        "run_id": 25,
+        "tns": -15298.55,
+        "TNS_EVAL": 15298.55,
+        "tns_source": "cp0_eval",
+        "power": 0.129
+      },
+      "normalized": {
+        "setup_tns_ns": -15.29855,
+        "power_W": 0.129,
+        "execution_status": "succeeded_reported",
+        "exit_code": null,
+        "metric_status": "valid"
+      },
+      "evidence_refs": [
+        "evidence/MET_FINAL_metrics_final_iter2.json#/24",
+        "evidence/MAIN_LOG_experiment_asap7_aes_TNS_EVAL_0730_0637.log#L1931-L1982"
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "annotation_id": "ANN_QA01_execution_status",
+      "target_type": "run",
+      "target_id": "RUN_I02_SLOT25_PLACE_OLD",
+      "label_schema_id": "execution_status",
+      "label_schema_version": "0.1",
+      "label_value": "failed",
+      "method": "assistant_evidence_review",
+      "annotator_ref": "codex_current_alignment",
+      "evidence_refs": [
+        "evidence/MAIN_LOG_experiment_asap7_aes_TNS_EVAL_0730_0637.log#L1079"
+      ],
+      "rule_version": null,
+      "model_version": null,
+      "prompt_ref": null,
+      "status": "determined",
+      "review_status": "not_expert_reviewed",
+      "supersedes_annotation_id": null,
+      "usage_scope": [
+        "retrospective_qa_reference"
+      ],
+      "available_at": "after_original_place"
+    },
+    {
+      "annotation_id": "ANN_QA01_tns_availability",
+      "target_type": "run",
+      "target_id": "RUN_I02_SLOT25_PLACE_OLD",
+      "label_schema_id": "tns_availability",
+      "label_schema_version": "0.1",
+      "label_value": "missing",
+      "method": "assistant_evidence_review",
+      "annotator_ref": "codex_current_alignment",
+      "evidence_refs": [
+        "evidence/MET_PLACE_metrics_place_iter2.json#/24/tns"
+      ],
+      "rule_version": null,
+      "model_version": null,
+      "prompt_ref": null,
+      "status": "determined",
+      "review_status": "not_expert_reviewed",
+      "supersedes_annotation_id": null,
+      "usage_scope": [
+        "retrospective_qa_reference"
+      ],
+      "available_at": "after_original_place"
+    },
+    {
+      "annotation_id": "ANN_QA02_applied_action",
+      "target_type": "step",
+      "target_id": "STEP_INHERIT",
+      "label_schema_id": "applied_action",
+      "label_schema_version": "0.1",
+      "label_value": {
+        "actor_type": "algorithm_and_executor",
+        "action": "inherit_and_apply",
+        "changed_parameter": {
+          "CTS_CLUSTER_SIZE": {
+            "old": 14,
+            "new": 16
+          }
+        },
+        "human_intervention": "not_recorded"
+      },
+      "method": "assistant_evidence_review",
+      "annotator_ref": "codex_current_alignment",
+      "evidence_refs": [
+        "evidence/LINEAGE_lineage_iter2.json#/stages/place/0",
+        "evidence/CFG_SOURCE_config_4.mk#L18",
+        "evidence/CFG_CHILD_config_25.mk#L18"
+      ],
+      "rule_version": null,
+      "model_version": null,
+      "prompt_ref": null,
+      "status": "determined",
+      "review_status": "not_expert_reviewed",
+      "supersedes_annotation_id": null,
+      "usage_scope": [
+        "retrospective_qa_reference"
+      ],
+      "available_at": "after_config_application"
+    },
+    {
+      "annotation_id": "ANN_QA03_power_constraint",
+      "target_type": "evaluation",
+      "target_id": "EVAL_FINAL_CHILD",
+      "label_schema_id": "power_constraint",
+      "label_schema_version": "0.1",
+      "label_value": "pass",
+      "method": "assistant_evidence_review",
+      "annotator_ref": "codex_current_alignment",
+      "evidence_refs": [
+        "evidence/POWER_BASE_power_base.txt#L1",
+        "evidence/REPORT_FINAL_eval_tns_final_run25.log#L83-L96"
+      ],
+      "rule_version": null,
+      "model_version": null,
+      "prompt_ref": null,
+      "status": "determined",
+      "review_status": "not_expert_reviewed",
+      "supersedes_annotation_id": null,
+      "usage_scope": [
+        "retrospective_qa_reference"
+      ],
+      "available_at": "after_final_evaluation"
+    },
+    {
+      "annotation_id": "ANN_QA03_setup_timing",
+      "target_type": "evaluation",
+      "target_id": "EVAL_FINAL_CHILD",
+      "label_schema_id": "setup_timing",
+      "label_schema_version": "0.1",
+      "label_value": "violated",
+      "method": "assistant_evidence_review",
+      "annotator_ref": "codex_current_alignment",
+      "evidence_refs": [
+        "evidence/REPORT_FINAL_eval_tns_final_run25.log#L83-L96"
+      ],
+      "rule_version": null,
+      "model_version": null,
+      "prompt_ref": null,
+      "status": "determined",
+      "review_status": "not_expert_reviewed",
+      "supersedes_annotation_id": null,
+      "usage_scope": [
+        "retrospective_qa_reference"
+      ],
+      "available_at": "after_final_evaluation"
+    },
+    {
+      "annotation_id": "ANN_QA04_parameter_effect",
+      "target_type": "step",
+      "target_id": "STEP_INHERIT",
+      "label_schema_id": "parameter_effect",
+      "label_schema_version": "0.1",
+      "label_value": null,
+      "method": "assistant_evidence_review",
+      "annotator_ref": "codex_current_alignment",
+      "evidence_refs": [
+        "evidence/MET_PLACE_metrics_place_iter2.json#/3/tns",
+        "evidence/MET_CTS_metrics_cts_iter2.json#/24/tns",
+        "evidence/MET_FINAL_metrics_final_iter2.json#/24/tns",
+        "evidence/LINEAGE_lineage_iter2.json#/stages/place/0"
+      ],
+      "rule_version": null,
+      "model_version": null,
+      "prompt_ref": null,
+      "status": "insufficient_evidence",
+      "review_status": "not_expert_reviewed",
+      "supersedes_annotation_id": null,
+      "usage_scope": [
+        "retrospective_qa_reference"
+      ],
+      "available_at": "after_final_evaluation"
+    }
+  ],
+  "qa_examples": [
+    {
+      "sample_id": "QA01",
+      "input": {
+        "question": "第 2 轮 slot 25 的原布局是否得到可用 TNS？",
+        "context": "主日志记录退出码 2，布局指标中 tns 为空。"
+      },
+      "reference_answer": "布局执行失败，本次 TNS 未测得。",
+      "annotation_refs": [
+        "ANN_QA01_execution_status",
+        "ANN_QA01_tns_availability"
+      ]
+    },
+    {
+      "sample_id": "QA02",
+      "input": {
+        "question": "继承 slot 4 后，哪个 CTS 参数发生了变化，由谁实施？",
+        "context": "继承事件 iter2:place:4->25。来源配置与应用后配置的 CTS_CLUSTER_SIZE 分别为 14、16。"
+      },
+      "reference_answer": "算法与执行框架继承布局并将 CTS_CLUSTER_SIZE 从 14 改为 16。现有记录无法确认该动作出自哪一次模型调用。",
+      "annotation_refs": [
+        "ANN_QA02_applied_action"
+      ]
+    },
+    {
+      "sample_id": "QA03",
+      "input": {
+        "question": "替换候选在 CP0 下，最终功耗是否达标？时序是否还有违例？",
+        "context": "功耗上限 0.133 W。最终报告给出功耗 0.129 W、TNS −15298.55 ps、WNS −121.47 ps。"
+      },
+      "reference_answer": "功耗低于上限 0.004 W。建立时间仍有违例，TNS 为 −15.29855 ns，WNS 为 −0.12147 ns。",
+      "annotation_refs": [
+        "ANN_QA03_power_constraint",
+        "ANN_QA03_setup_timing"
+      ]
+    },
+    {
+      "sample_id": "QA04",
+      "input": {
+        "question": "能否据此认定 CTS_CLUSTER_SIZE 从 14 调到 16 改善了最终时序？",
+        "context": "来源布局 TNS 为 −6.82905 ns，替换候选 CTS 为 −6.41133 ns，最终为 −15.29855 ns。"
+      },
+      "reference_answer": "无法判定。还需要从同一检查点用 14 与 16 分别运行，固定其他条件，在同一最终阶段和评价条件下比较。",
+      "annotation_refs": [
+        "ANN_QA04_parameter_effect"
+      ]
+    }
+  ]
+}
+

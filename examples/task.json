@@ -1,0 +1,123 @@
+{
+    "schema_version": "metrics3.1-real-case-draft-2",
+    "task_id": "20260730_063712_seed42",
+    "description": "AES / ASAP7: 功耗约束下优化最终共同周期评价的TNS绝对值。",
+    "design": "aes",
+    "platform": "asap7",
+    "case_scope": {
+      "iteration": 2,
+      "target_slot_id": 25,
+      "source_slot_id": 4,
+      "focus_event": "iter2:place:4->25"
+    },
+    "objective": {
+      "metric_id": "setup_tns_abs",
+      "direction": "minimize",
+      "stage": "final",
+      "unit": "ns"
+    },
+    "feasibility_rule": {
+      "metric_id": "power_total",
+      "op": "<=",
+      "threshold": 0.133,
+      "unit": "W",
+      "view_id": "VIEW_CP0",
+      "known_after": "iteration_1_final",
+      "evidence": {
+        "artifact_ref": "POWER_BASE",
+        "line_range_1based_inclusive": [
+          1,
+          1
+        ]
+      }
+    },
+    "budget": {
+      "iterations": 25,
+      "slots_per_iteration": 50,
+      "scheduled_slot_budget": 1250,
+      "budget_semantics": "scheduled_slots_not_independent_trajectories"
+    },
+    "initial_snapshot_id": null,
+    "initial_snapshot_missing_reason": "campaign_initial_design_not_archived_in_supplied_package",
+    "human_actor_capture": "not_recorded",
+    "views": [
+      {
+        "view_id": "VIEW_CP0",
+        "scope": "common_clock_evaluation",
+        "clock_name": "eval_clk",
+        "clock_port": "clk",
+        "requested_period": 393.309,
+        "unit": "ps",
+        "normalized_period_ns": 0.393309,
+        "constraint_method": "evaluator_creates_eval_clk",
+        "implementation_sdc_ref": "SDC_IMPLEMENTATION",
+        "evaluation_sdc_ref": null,
+        "evaluation_sdc_missing_reason": "log shows new clock creation; no full evaluation constraint file supplied",
+        "corner_definition": null,
+        "library_manifest_ref": null,
+        "evaluator_script_ref": null,
+        "completeness": "partial",
+        "evidence": [
+          {
+            "artifact_ref": "REPORT_FINAL",
+            "line_range_1based_inclusive": [
+              26,
+              34
+            ]
+          }
+        ]
+      }
+    ],
+    "environment": {
+      "environment_id": "ENV_A2ORFO",
+      "flow_git_commit_recorded": "12f1f41",
+      "openroad_version_reported": "a2b48ce824f542520e9d56f8d01e3fda25f0d316",
+      "evidence": [
+        {
+          "artifact_ref": "MANIFEST",
+          "json_pointer": "/git_commit"
+        },
+        {
+          "artifact_ref": "REPORT_FINAL",
+          "line_range_1based_inclusive": [
+            1,
+            1
+          ]
+        }
+      ],
+      "dependency_bundle_available": false
+    },
+    "candidates": [
+      {
+        "candidate_id": "cand-i0002-05e047ad4b0d2a1fbf3c70e7",
+        "iteration": 2,
+        "slot_id_at_source_stage": 4,
+        "role": "parent"
+      },
+      {
+        "candidate_id": "cand-i0002-2dc3b9085251b501144611da",
+        "iteration": 2,
+        "slot_id_at_source_stage": 25,
+        "role": "replaced_candidate"
+      },
+      {
+        "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+        "iteration": 2,
+        "slot_id_at_source_stage": 25,
+        "role": "derived_candidate",
+        "parent_candidate_id": "cand-i0002-05e047ad4b0d2a1fbf3c70e7",
+        "created_by_step_id": "STEP_INHERIT"
+      }
+    ],
+    "evidence": {
+      "artifact_ref": "MANIFEST"
+    },
+    "random_seed": 42,
+    "search_space": {
+      "definition_ref": null,
+      "capture_status": "not_available_as_complete_search_space",
+      "note": "Observed parameter values are not declared as allowed bounds."
+    }
+  }
+  
+  

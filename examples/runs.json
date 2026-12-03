@@ -1,0 +1,121 @@
+{
+    "schema_version": "metrics3.1-real-case-draft-2",
+    "runs": [
+      {
+        "run_id": "RUN_I02_SLOT04_PLACE",
+        "iteration": 2,
+        "slot_id": 4,
+        "source_run_id": 4,
+        "source_run_id_semantics": "slot_id",
+        "stage": "place",
+        "candidate_id": "cand-i0002-05e047ad4b0d2a1fbf3c70e7",
+        "execution_status": "succeeded_reported",
+        "exit_code": null,
+        "exit_code_capture": "numeric_exit_code_not_preserved_in_selected_evidence",
+        "input_snapshot_id": null,
+        "output_snapshot_id": "SNAP_PLACE_SOURCE",
+        "snapshot_missing_reason": "input_or_output_not_captured",
+        "environment_id": "ENV_A2ORFO",
+        "command_argv": null,
+        "command_missing_reason": "individual_invocation_not_recovered",
+        "wall_time_s": null,
+        "wall_time_missing_reason": "stage_duration_not_recovered",
+        "evidence": {
+          "artifact_ref": "MAIN_LOG",
+          "line_range_1based_inclusive": [
+            1058,
+            1058
+          ]
+        }
+      },
+      {
+        "run_id": "RUN_I02_SLOT25_PLACE_OLD",
+        "iteration": 2,
+        "slot_id": 25,
+        "source_run_id": 25,
+        "source_run_id_semantics": "slot_id",
+        "stage": "place",
+        "candidate_id": "cand-i0002-2dc3b9085251b501144611da",
+        "execution_status": "failed",
+        "exit_code": 2,
+        "exit_code_capture": "explicit_log",
+        "input_snapshot_id": null,
+        "output_snapshot_id": null,
+        "snapshot_missing_reason": "input_or_output_not_captured",
+        "environment_id": "ENV_A2ORFO",
+        "command_argv": null,
+        "command_missing_reason": "individual_invocation_not_recovered",
+        "wall_time_s": null,
+        "wall_time_missing_reason": "stage_duration_not_recovered",
+        "evidence": {
+          "artifact_ref": "MAIN_LOG",
+          "line_range_1based_inclusive": [
+            1028,
+            1079
+          ]
+        }
+      },
+      {
+        "run_id": "RUN_I02_SLOT25_CTS",
+        "iteration": 2,
+        "slot_id": 25,
+        "source_run_id": 25,
+        "source_run_id_semantics": "slot_id",
+        "stage": "cts",
+        "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+        "execution_status": "succeeded_reported",
+        "exit_code": null,
+        "exit_code_capture": "numeric_exit_code_not_preserved_in_selected_evidence",
+        "input_snapshot_id": "SNAP_PLACE_SOURCE",
+        "output_snapshot_id": "SNAP_CTS_CHILD",
+        "snapshot_missing_reason": null,
+        "environment_id": "ENV_A2ORFO",
+        "command_argv": null,
+        "command_missing_reason": "individual_invocation_not_recovered",
+        "wall_time_s": null,
+        "wall_time_missing_reason": "stage_duration_not_recovered",
+        "evidence": {
+          "artifact_ref": "MAIN_LOG",
+          "line_range_1based_inclusive": [
+            1508,
+            1559
+          ]
+        }
+      },
+      {
+        "run_id": "RUN_I02_SLOT25_ROUTE_FINISH",
+        "iteration": 2,
+        "slot_id": 25,
+        "source_run_id": 25,
+        "source_run_id_semantics": "slot_id",
+        "stage": "route_finish",
+        "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+        "execution_status": "succeeded_reported",
+        "exit_code": null,
+        "exit_code_capture": "numeric_exit_code_not_preserved_in_selected_evidence",
+        "input_snapshot_id": "SNAP_CTS_CHILD",
+        "output_snapshot_id": "SNAP_FINAL_CHILD",
+        "snapshot_missing_reason": null,
+        "environment_id": "ENV_A2ORFO",
+        "command_argv": null,
+        "command_missing_reason": "individual_invocation_not_recovered",
+        "wall_time_s": null,
+        "wall_time_missing_reason": "stage_duration_not_recovered",
+        "evidence": {
+          "artifact_ref": "MAIN_LOG",
+          "line_range_1based_inclusive": [
+            1931,
+            1982
+          ]
+        }
+      }
+    ],
+    "campaign_launch_command": "./maindriver.sh -p asap7 -d aes -o TNS_EVAL -i 25 -r 50 -s gwtw -A -P -F --seed 42 --cpus 100",
+    "campaign_command_evidence": {
+      "artifact_ref": "MANIFEST",
+      "json_pointer": "/command"
+    },
+    "task_id": "20260730_063712_seed42"
+  }
+  
+  

@@ -1,0 +1,222 @@
+{
+    "schema_version": "metrics3.1-real-case-draft-2",
+    "features": [
+      {
+        "feature_id": "FEATURE_FINAL_SETUP_PATH",
+        "snapshot_id": "SNAP_FINAL_CHILD",
+        "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+        "view_id": "VIEW_CP0",
+        "representation": "ordered_timing_report_points",
+        "feature_name": "reported_worst_setup_path",
+        "artifact_ref": "REPORT_FINAL",
+        "evidence_lines": [
+          37,
+          80
+        ],
+        "startpoint": "sa12_sr[0]$_DFF_P_",
+        "endpoint": "sa20_sr[0]$_DFF_P_",
+        "path_group": "eval_clk",
+        "path_type": "max",
+        "reported_slack": -0.12147,
+        "slack_unit": "ns",
+        "raw_slack_ps": -121.47,
+        "reported_arrival_ps": 589.16,
+        "reported_required_ps": 467.68,
+        "points": [
+          {
+            "order": 0,
+            "pin": "sa12_sr[0]$_DFF_P_/CLK",
+            "cell_type": "DFFHQNx2_ASAP7_75t_R",
+            "transition": "rise",
+            "reported_increment_ps": 0.0,
+            "reported_arrival_ps": 97.87,
+            "source_line": 48
+          },
+          {
+            "order": 1,
+            "pin": "sa12_sr[0]$_DFF_P_/QN",
+            "cell_type": "DFFHQNx2_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 59.17,
+            "reported_arrival_ps": 157.04,
+            "source_line": 49
+          },
+          {
+            "order": 2,
+            "pin": "rebuffer9181/Y",
+            "cell_type": "BUFx6f_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 24.42,
+            "reported_arrival_ps": 181.46,
+            "source_line": 50
+          },
+          {
+            "order": 3,
+            "pin": "_25977_/Y",
+            "cell_type": "XOR2x2_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 37.24,
+            "reported_arrival_ps": 218.69,
+            "source_line": 51
+          },
+          {
+            "order": 4,
+            "pin": "_25982_/Y",
+            "cell_type": "XOR2x2_ASAP7_75t_R",
+            "transition": "rise",
+            "reported_increment_ps": 37.52,
+            "reported_arrival_ps": 256.21,
+            "source_line": 52
+          },
+          {
+            "order": 5,
+            "pin": "_25983_/Y",
+            "cell_type": "NOR2x1p5_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 9.74,
+            "reported_arrival_ps": 265.96,
+            "source_line": 53
+          },
+          {
+            "order": 6,
+            "pin": "_25984_/Y",
+            "cell_type": "OAI21x1_ASAP7_75t_R",
+            "transition": "rise",
+            "reported_increment_ps": 23.19,
+            "reported_arrival_ps": 289.15,
+            "source_line": 54
+          },
+          {
+            "order": 7,
+            "pin": "_25985_/Y",
+            "cell_type": "INVx2_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 13.8,
+            "reported_arrival_ps": 302.95,
+            "source_line": 55
+          },
+          {
+            "order": 8,
+            "pin": "_26030_/Y",
+            "cell_type": "OAI21x1_ASAP7_75t_R",
+            "transition": "rise",
+            "reported_increment_ps": 23.28,
+            "reported_arrival_ps": 326.23,
+            "source_line": 56
+          },
+          {
+            "order": 9,
+            "pin": "_26032_/Y",
+            "cell_type": "NAND2x2_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 13.99,
+            "reported_arrival_ps": 340.22,
+            "source_line": 57
+          },
+          {
+            "order": 10,
+            "pin": "_30759_/SN",
+            "cell_type": "HAxp5_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 60.69,
+            "reported_arrival_ps": 400.91,
+            "source_line": 58
+          },
+          {
+            "order": 11,
+            "pin": "place5596/Y",
+            "cell_type": "BUFx6f_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 35.08,
+            "reported_arrival_ps": 435.98,
+            "source_line": 59
+          },
+          {
+            "order": 12,
+            "pin": "_26115_/Y",
+            "cell_type": "AO21x2_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 32.94,
+            "reported_arrival_ps": 468.92,
+            "source_line": 60
+          },
+          {
+            "order": 13,
+            "pin": "place5156/Y",
+            "cell_type": "BUFx6f_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 22.45,
+            "reported_arrival_ps": 491.38,
+            "source_line": 61
+          },
+          {
+            "order": 14,
+            "pin": "_26123_/Y",
+            "cell_type": "AO21x1_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 21.78,
+            "reported_arrival_ps": 513.16,
+            "source_line": 62
+          },
+          {
+            "order": 15,
+            "pin": "_26128_/Y",
+            "cell_type": "AO21x1_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 24.19,
+            "reported_arrival_ps": 537.34,
+            "source_line": 63
+          },
+          {
+            "order": 16,
+            "pin": "_26138_/Y",
+            "cell_type": "NAND2x1p5_ASAP7_75t_R",
+            "transition": "rise",
+            "reported_increment_ps": 13.72,
+            "reported_arrival_ps": 551.07,
+            "source_line": 64
+          },
+          {
+            "order": 17,
+            "pin": "_26160_/Y",
+            "cell_type": "AOI21x1_ASAP7_75t_R",
+            "transition": "fall",
+            "reported_increment_ps": 11.93,
+            "reported_arrival_ps": 563.0,
+            "source_line": 65
+          },
+          {
+            "order": 18,
+            "pin": "_26224_/Y",
+            "cell_type": "OAI21x1_ASAP7_75t_R",
+            "transition": "rise",
+            "reported_increment_ps": 24.56,
+            "reported_arrival_ps": 587.56,
+            "source_line": 66
+          },
+          {
+            "order": 19,
+            "pin": "sa20_sr[0]$_DFF_P_/D",
+            "cell_type": "DFFHQNx1_ASAP7_75t_R",
+            "transition": "rise",
+            "reported_increment_ps": 1.6,
+            "reported_arrival_ps": 589.16,
+            "source_line": 67
+          }
+        ],
+        "interpretation": "Ordered pin observations in the timing report, not a complete netlist or all timing arcs. Increment columns preserve report semantics and are not relabeled as cell-only delay.",
+        "coordinates_available": false,
+        "extraction_method": "regex_from_supplied_timing_report",
+        "source_completeness": "one_reported_path_only"
+      }
+    ],
+    "spatial_features": {
+      "records": [],
+      "capture_status": "not_available",
+      "reason": "No layout database, cell coordinate table or spatial array supplied. No synthetic 256x256 array is created."
+    },
+    "task_id": "20260730_063712_seed42"
+  }
+  
+  
+  

@@ -1,0 +1,174 @@
+{
+    "schema_version": "metrics3.1-real-case-draft-2",
+    "steps": [
+      {
+        "step_id": "STEP_MODEL_R01",
+        "actor_type": "agent",
+        "actor_role": "modeling",
+        "action": "select_surrogate_configuration",
+        "source_iteration": 1,
+        "actual_messages_ref": null,
+        "input_capture_status": "not_preserved_as_complete_messages",
+        "public_output": {
+          "inspection": {
+            "n_clusters": 3,
+            "correlation_threshold": 0.7
+          },
+          "model": {
+            "kernel_type": "matern",
+            "preprocessing": "standard",
+            "acquisition": "ei",
+            "explore_frac": 0.2
+          }
+        },
+        "evidence": {
+          "artifact_ref": "MAIN_LOG",
+          "line_range_1based_inclusive": [
+            953,
+            960
+          ]
+        }
+      },
+      {
+        "step_id": "STEP_CRITIC_R01",
+        "actor_type": "agent",
+        "actor_role": "policy_critic",
+        "action": "critique_and_update_instructions",
+        "source_iteration": 1,
+        "actual_messages_ref": null,
+        "input_capture_status": "not_preserved_as_complete_messages",
+        "public_output": "The 40% flow-failure rate and 20% power-infeasible rate show that feasibility was underweighted; next iteration should explicitly model placement/routing completion and power, rejecting candidates resembling the failure regime of high utilization/density, large CTS clusters, high pin adjustment, and long `clk_period`. The nominal `explore_frac=0.2` is inconsistent with selecting 25/50 LHS candidates plus 17 quota-forced candidates, so reduce broad exploration and concentrate most runs around the feasible 64%-utilization, ~0.092-density, ~229-clock basin containing the incumbent. Exploitation should use constrained EI—improvement in `abs(TNS@CP0)` multiplied by predicted flow and power feasibility—not unconstrained quality/uncertainty scoring, while retaining a small set of deliberately distant, feasibility-screened probes. Finally, spend runs on full static-config replays and post-CTS/routing validation of the incumbent neighborhood, because no configuration is independently reproducible and the best routing result (17369.61) is materially worse than the clean incumbent (15599.08).",
+        "updated_instruction_archive_ref": "PROMPT_ARCHIVE",
+        "effective_call_id": null,
+        "effective_call_missing_reason": "archive does not identify exact next model invocation",
+        "evidence": {
+          "artifact_ref": "MAIN_LOG",
+          "line_range_1based_inclusive": [
+            973,
+            976
+          ]
+        }
+      },
+      {
+        "step_id": "STEP_INHERIT",
+        "actor_type": "algorithm_and_executor",
+        "actor_role": "GWTW_and_execution_framework",
+        "action": "inherit_state_and_apply_cts_parameters",
+        "proposal_origin": "exploit",
+        "recorded_time": "2026-07-30T07:59:49.802251+00:00",
+        "raw_event_id": "iter2:place:4->25",
+        "source_slot_id": 4,
+        "target_slot_id": 25,
+        "source_candidate_id": "cand-i0002-05e047ad4b0d2a1fbf3c70e7",
+        "replaced_candidate_id": "cand-i0002-2dc3b9085251b501144611da",
+        "output_candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+        "input_snapshot_id": "SNAP_PLACE_SOURCE",
+        "source_config_ref": "CFG_SOURCE",
+        "applied_config_ref": "CFG_CHILD",
+        "generated_params": {
+          "CTS_CLUSTER_DIAMETER": 92,
+          "CTS_CLUSTER_SIZE": 16,
+          "TNS_END_PERCENT": 100
+        },
+        "parameter_change_relative_to": "CFG_SOURCE_after_clone_not_old_slot25_config",
+        "config_diff": {
+          "CTS_CLUSTER_SIZE": {
+            "old": 14,
+            "new": 16
+          }
+        },
+        "source_effective_params": {
+          "ABOVE_LAYER_ADJUST": 0.4651,
+          "CELL_PAD_IN_SITES_DETAIL_PLACEMENT": 0.0,
+          "CELL_PAD_IN_SITES_GLOBAL_PLACEMENT": 0.0,
+          "CORE_UTILIZATION": 57.0,
+          "CTS_CLUSTER_DIAMETER": 92.0,
+          "CTS_CLUSTER_SIZE": 14.0,
+          "ENABLE_DPO": 1.0,
+          "PIN_LAYER_ADJUST": 0.4664,
+          "PLACE_DENSITY_LB_ADDON": 0.1807,
+          "SYNTH_FLATTEN": 1.0,
+          "TNS_END_PERCENT": 100.0,
+          "clk_period": 207.3608
+        },
+        "applied_effective_params": {
+          "ABOVE_LAYER_ADJUST": 0.4651,
+          "CELL_PAD_IN_SITES_DETAIL_PLACEMENT": 0.0,
+          "CELL_PAD_IN_SITES_GLOBAL_PLACEMENT": 0.0,
+          "CORE_UTILIZATION": 57.0,
+          "CTS_CLUSTER_DIAMETER": 92.0,
+          "CTS_CLUSTER_SIZE": 16.0,
+          "ENABLE_DPO": 1.0,
+          "PIN_LAYER_ADJUST": 0.4664,
+          "PLACE_DENSITY_LB_ADDON": 0.1807,
+          "SYNTH_FLATTEN": 1.0,
+          "TNS_END_PERCENT": 100.0,
+          "clk_period": 207.3608
+        },
+        "status_recorded": {
+          "checkpoint_copy": "ok",
+          "config_copy": "ok",
+          "params_apply": "ok"
+        },
+        "actual_model_messages_ref": null,
+        "decision_rationale_status": "not_recorded_for_this_event",
+        "evidence": {
+          "artifact_ref": "LINEAGE",
+          "json_pointer": "/stages/place/0"
+        }
+      },
+      {
+        "step_id": "STEP_RUN_CTS",
+        "actor_type": "executor",
+        "action": "run_stage",
+        "depends_on": [
+          "STEP_INHERIT"
+        ],
+        "inputs": {
+          "snapshot_id": "SNAP_PLACE_SOURCE",
+          "config_ref": "CFG_CHILD",
+          "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44"
+        },
+        "outputs": {
+          "run_id": "RUN_I02_SLOT25_CTS",
+          "snapshot_id": "SNAP_CTS_CHILD"
+        },
+        "evidence": {
+          "artifact_ref": "MAIN_LOG",
+          "line_range_1based_inclusive": [
+            1508,
+            1559
+          ]
+        }
+      },
+      {
+        "step_id": "STEP_RUN_ROUTE_FINISH",
+        "actor_type": "executor",
+        "action": "run_stage",
+        "depends_on": [
+          "STEP_RUN_CTS"
+        ],
+        "inputs": {
+          "snapshot_id": "SNAP_CTS_CHILD",
+          "config_ref": "CFG_CHILD",
+          "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44"
+        },
+        "outputs": {
+          "run_id": "RUN_I02_SLOT25_ROUTE_FINISH",
+          "snapshot_id": "SNAP_FINAL_CHILD"
+        },
+        "evidence": {
+          "artifact_ref": "MAIN_LOG",
+          "line_range_1based_inclusive": [
+            1931,
+            1982
+          ]
+        }
+      }
+    ],
+    "ordering_rule": "depends_on represents evidenced execution dependencies; prior Agent records are context, not asserted causes of STEP_INHERIT.",
+    "task_id": "20260730_063712_seed42"
+  }
+  
+  
+  

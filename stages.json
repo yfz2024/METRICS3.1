@@ -1,0 +1,37 @@
+{
+  "aliases": {
+    "1_1_yosys_canonicalize": "synthesis",
+    "1_2_yosys": "synthesis",
+    "2_1_floorplan": "floorplan",
+    "2_2_floorplan_macro": "floorplan",
+    "2_3_floorplan_tapcell": "floorplan",
+    "2_4_floorplan_pdn": "floorplan",
+    "3_1_place_gp_skip_io": "global_placement",
+    "3_2_place_iop": "floorplan",
+    "3_3_place_gp": "global_placement",
+    "3_4_place_resized": "placement_optimization",
+    "3_5_place_dp": "detailed_placement",
+    "4_1_cts": "cts",
+    "5_1_grt": "global_routing",
+    "5_2_route": "detailed_routing",
+    "5_3_fillcell": "physical_finishing",
+    "6_1_fill": "physical_finishing",
+    "6_1_merge": "physical_finishing",
+    "6_report": "final_evaluation"
+  },
+  "additional_stages": [
+    "legalization",
+    "routing_optimization",
+    "signoff_sta",
+    "signoff_physical",
+    "signoff_ir_em",
+    "signoff_lec"
+  ],
+  "layers": [
+    "global_metrics",
+    "statistical_distributions",
+    "spatial_features",
+    "critical_objects",
+    "actions_outcomes"
+  ]
+}

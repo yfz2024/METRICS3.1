@@ -1,0 +1,94 @@
+{
+    "schema_version": "metrics3.1-real-case-draft-2",
+    "evaluations": [
+      {
+        "evaluation_id": "EVAL_PLACE_SOURCE",
+        "run_id": "RUN_I02_SLOT04_PLACE",
+        "snapshot_id": "SNAP_PLACE_SOURCE",
+        "snapshot_missing_reason": null,
+        "candidate_id": "cand-i0002-05e047ad4b0d2a1fbf3c70e7",
+        "stage": "place",
+        "view_id": "VIEW_CP0",
+        "measurement_selector": {
+          "artifact_ref": "METRICS_TABLE",
+          "evaluation_id": "EVAL_PLACE_SOURCE"
+        },
+        "measurement_status": "valid",
+        "final_power_gate": "not_applied_at_this_stage",
+        "setup_timing_has_violation": true,
+        "signoff_status": "not_evaluated",
+        "evidence": {
+          "artifact_ref": "MET_PLACE",
+          "json_pointer": "/3"
+        }
+      },
+      {
+        "evaluation_id": "EVAL_PLACE_OLD",
+        "run_id": "RUN_I02_SLOT25_PLACE_OLD",
+        "snapshot_id": null,
+        "snapshot_missing_reason": "old_candidate_has_no_completed_place_state",
+        "candidate_id": "cand-i0002-2dc3b9085251b501144611da",
+        "stage": "place",
+        "view_id": null,
+        "measurement_selector": {
+          "artifact_ref": "METRICS_TABLE",
+          "evaluation_id": "EVAL_PLACE_OLD"
+        },
+        "measurement_status": "missing",
+        "final_power_gate": "not_applied_at_this_stage",
+        "setup_timing_has_violation": null,
+        "signoff_status": "not_evaluated",
+        "evidence": {
+          "artifact_ref": "MET_PLACE",
+          "json_pointer": "/24"
+        }
+      },
+      {
+        "evaluation_id": "EVAL_CTS_CHILD",
+        "run_id": "RUN_I02_SLOT25_CTS",
+        "snapshot_id": "SNAP_CTS_CHILD",
+        "snapshot_missing_reason": null,
+        "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+        "stage": "cts",
+        "view_id": "VIEW_CP0",
+        "measurement_selector": {
+          "artifact_ref": "METRICS_TABLE",
+          "evaluation_id": "EVAL_CTS_CHILD"
+        },
+        "measurement_status": "valid",
+        "final_power_gate": "not_applied_at_this_stage",
+        "setup_timing_has_violation": true,
+        "signoff_status": "not_evaluated",
+        "evidence": {
+          "artifact_ref": "MET_CTS",
+          "json_pointer": "/24"
+        }
+      },
+      {
+        "evaluation_id": "EVAL_FINAL_CHILD",
+        "run_id": "RUN_I02_SLOT25_ROUTE_FINISH",
+        "snapshot_id": "SNAP_FINAL_CHILD",
+        "snapshot_missing_reason": null,
+        "candidate_id": "cand-i0002-309dbaeee3576be9171d6c44",
+        "stage": "final",
+        "view_id": "VIEW_CP0",
+        "measurement_selector": {
+          "artifact_ref": "METRICS_TABLE",
+          "evaluation_id": "EVAL_FINAL_CHILD"
+        },
+        "measurement_status": "valid",
+        "final_power_gate": "pass",
+        "setup_timing_has_violation": true,
+        "signoff_status": "not_evaluated",
+        "evidence": {
+          "artifact_ref": "MET_FINAL",
+          "json_pointer": "/24"
+        }
+      }
+    ],
+    "acceptance_note": "Source task optimizes TNS subject to power; no 13000um2 area ceiling or WNS>=0 acceptance rule is invented. Not a signoff declaration.",
+    "task_id": "20260730_063712_seed42"
+  }
+  
+  
+  

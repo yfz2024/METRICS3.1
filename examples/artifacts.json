@@ -1,0 +1,285 @@
+{
+    "schema_version": "metrics3.1-real-case-draft-2",
+    "path_base": "directory_containing_artifacts.json",
+    "artifacts": [
+      {
+        "artifact_id": "MANIFEST",
+        "kind": "source_file",
+        "path": "evidence/MANIFEST_campaign_manifest.json",
+        "sha256": "a8c388176b5bf2de32b05a063cecb7eec75bf854e85915224b59fac86fd8693d",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/campaign_manifest.json",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "LINEAGE",
+        "kind": "source_file",
+        "path": "evidence/LINEAGE_lineage_iter2.json",
+        "sha256": "54ba72b01a7dc16bed137e0698ac5a37a2b953cdae31ac85fbcd36a922c83b16",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/lineage_iter2.json",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "LIFECYCLE",
+        "kind": "source_file",
+        "path": "evidence/LIFECYCLE_candidate_lifecycle_iter2.json",
+        "sha256": "ab61987c067de84e319774adb46480874e4daa51ece257f29912f4ba82100052",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/candidate_lifecycle_iter2.json",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "MET_PLACE",
+        "kind": "source_file",
+        "path": "evidence/MET_PLACE_metrics_place_iter2.json",
+        "sha256": "07f48fda8661ff7fa80e0ef0e89ed24a7eea5fe8ba6ab8723011a074038d6fff",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/metrics_place_iter2.json",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "MET_CTS",
+        "kind": "source_file",
+        "path": "evidence/MET_CTS_metrics_cts_iter2.json",
+        "sha256": "5374a161dcf9e4ff7bd879e8cecf8d90384c50ddfa5ef6901124bc80dcd93142",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/metrics_cts_iter2.json",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "MET_FINAL",
+        "kind": "source_file",
+        "path": "evidence/MET_FINAL_metrics_final_iter2.json",
+        "sha256": "569a611b03d1fdbd8536c437b911b9fe4c806bb662f61722058affb3bda1b317",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/metrics_final_iter2.json",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "CFG_SOURCE",
+        "kind": "source_file",
+        "path": "evidence/CFG_SOURCE_config_4.mk",
+        "sha256": "113b8b0f918b7186567738250c49ddbf5cdf660408af45640adf2e0ea4d5bea8",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/config_4.mk",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "CFG_CHILD",
+        "kind": "source_file",
+        "path": "evidence/CFG_CHILD_config_25.mk",
+        "sha256": "f4ca372a3c43fc16ae8e50f535257c423f224c1b4e49b0ee2e247440e86376d6",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/config_25.mk",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "SDC_IMPLEMENTATION",
+        "kind": "source_file",
+        "path": "evidence/SDC_IMPLEMENTATION_constraint_4.sdc",
+        "sha256": "3470321d084840a6b6006c35d25941b91b70687645af45173647c24b564528be",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/constraint_4.sdc",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "LOG_FLOW",
+        "kind": "source_file",
+        "path": "evidence/LOG_FLOW_asap7_aes_run25.log",
+        "sha256": "eb70d19da94440bc5ff82789d9086b9edb808c24c759a01baf067fa6db4412a2",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/logs_dump/asap7_aes_run25.log",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "REPORT_FINAL",
+        "kind": "source_file",
+        "path": "evidence/REPORT_FINAL_eval_tns_final_run25.log",
+        "sha256": "1fa329cdcbabfe7991dfa1140d53ad879b768acb517c416923e55f56c5284ca1",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/logs_dump/eval_tns_final_run25.log",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "MAIN_LOG",
+        "kind": "source_file",
+        "path": "evidence/MAIN_LOG_experiment_asap7_aes_TNS_EVAL_0730_0637.log",
+        "sha256": "8366a0f29937a24338f178796b8c96d18e1d654d8e47ca8c7ea07bfcd2190fa5",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/experiment_asap7_aes_TNS_EVAL_0730_0637.log",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "CP0",
+        "kind": "source_file",
+        "path": "evidence/CP0_cp0.txt",
+        "sha256": "283aac72d6780ba980fc42a0bfec1183977f46459a6bbaa031e0997e6d6a02fd",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_1/cp0.txt",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "POWER_BASE",
+        "kind": "source_file",
+        "path": "evidence/POWER_BASE_power_base.txt",
+        "sha256": "3f5f2ac2468fe8d330a7b8023fa94b5e35c6c40b8d2b82a07dafece292ffe358",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_1/power_base.txt",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "PROMPT_ARCHIVE",
+        "kind": "source_file",
+        "path": "evidence/PROMPT_ARCHIVE_agentic_prompts_asap7_aes.json",
+        "sha256": "32d47b9a8a75697debeb5d1784f55fd0667e39c9941385ee16c34eca0c6d4e1c",
+        "hash_verification": "verified_against_supplied_bytes",
+        "availability": "included",
+        "source_path": "/Users/yanfei/Desktop/项目/示例/aes/result_dump_2/agentic_prompts_asap7_aes.json",
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null,
+        "producer_step_id": null,
+        "producer_missing_reason": "source_artifact_not_generated_by_this_adapter"
+      },
+      {
+        "artifact_id": "ODB_PLACE_SOURCE",
+        "kind": "openroad_database",
+        "path": null,
+        "availability": "not_in_supplied_package",
+        "recorded_source_path": "/scripts/ORFS-Research/DRP-Agent/results/asap7/aes/run_4/3_place.odb",
+        "sha256": "33c6c3af676d7b3f73e2c6bb651ea32e7bb60bfb51d439f952a0c9a38ad5ce3c",
+        "hash_verification": "recorded_only_file_unavailable",
+        "size_bytes_recorded": 9861669,
+        "evidence": {
+          "artifact_ref": "LINEAGE",
+          "json_pointer": "/stages/place/0/checkpoint"
+        },
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null
+      },
+      {
+        "artifact_id": "ODB_CTS_CHILD",
+        "kind": "openroad_database",
+        "path": null,
+        "availability": "not_in_supplied_package",
+        "recorded_source_path": "/scripts/ORFS-Research/DRP-Agent/results/asap7/aes/run_25/4_cts.odb",
+        "sha256": "4026ce9cce6215056fb67b8d47d57787845ce31b9a1992f716a199010669c306",
+        "hash_verification": "recorded_only_file_unavailable",
+        "size_bytes_recorded": 9880569,
+        "evidence": {
+          "artifact_ref": "LINEAGE",
+          "json_pointer": "/stages/cts/6/checkpoint"
+        },
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null
+      },
+      {
+        "artifact_id": "ODB_FINAL_CHILD",
+        "kind": "openroad_database",
+        "path": null,
+        "availability": "not_in_supplied_package",
+        "recorded_source_path": "/scripts/ORFS-Research/DRP-Agent/results/asap7/aes/run_25/6_final.odb",
+        "sha256": null,
+        "hash_verification": "not_recorded",
+        "evidence": {
+          "artifact_ref": "REPORT_FINAL",
+          "line_range_1based_inclusive": [
+            27,
+            27
+          ]
+        },
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null
+      },
+      {
+        "artifact_id": "SPEF_FINAL_CHILD",
+        "kind": "spef",
+        "path": null,
+        "availability": "not_in_supplied_package",
+        "recorded_source_path": "/scripts/ORFS-Research/DRP-Agent/results/asap7/aes/run_25/6_final.spef",
+        "sha256": null,
+        "hash_verification": "not_recorded",
+        "evidence": {
+          "artifact_ref": "REPORT_FINAL",
+          "line_range_1based_inclusive": [
+            31,
+            31
+          ]
+        },
+        "permission_status": "not_recorded_in_source",
+        "access_policy_ref": null
+      },
+      {
+        "artifact_id": "METRICS_TABLE",
+        "kind": "normalized_metric_table",
+        "path": "metrics.csv",
+        "availability": "included",
+        "sha256": "24e9c3824fa6601b0890630b65ff3c92b1b9db57e0b81bc87e61550f36bde3e9",
+        "hash_verification": "verified_against_supplied_bytes",
+        "format": "csv",
+        "producer": "build_real_json.py",
+        "permission_status": "inherits_source_unresolved",
+        "access_policy_ref": null
+      }
+    ],
+    "permission_note": "No source ACL was supplied; access_policy_ref=null means unknown, not public.",
+    "task_id": "20260730_063712_seed42"
+  }
+  
+  
