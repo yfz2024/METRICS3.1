@@ -10,6 +10,7 @@ METRICS3.1 aims to turn digital IC design data and engineering actions into trac
 - [From Archived Evidence to Agent Samples](#from-archived-evidence-to-agent-samples)
 - [Intended Deliverables](#intended-deliverables)
 - [Repository Structure](#repository-structure)
+- [METRICS3.1 Architecture](#metrics3.1-architecture)
 - [Seven Record Types and Naming Conventions](#seven-record-types-and-naming-conventions)
 - [Stages and Collection Scope](#stages-and-collection-scope)
 - [Three Parsing Tools](#three-parsing-tools)
@@ -80,6 +81,52 @@ The following sections describe the current implementation and its limits. The e
 
 
 ## Repository Structure
+
+```
+METRICS3.1/
+├── README.md
+├── METRICS3.1_Stage_Data_Collection.xlsx
+├── stages.json
+├── labels.json
+│
+├── examples/                       # Example of data standard
+│   ├── task.json
+│   ├── snapshots.json
+│   ├── steps.json
+│   ├── runs.json
+│   ├── evaluations.json
+│   ├── artifacts.json
+│   ├── features.json
+│   └── Cleaning_Annotation.json
+│
+└── datasets/                       # Model training data
+    │
+    ├── diagnosis/                  # Diagnostic Q&A
+    │   ├── README.md
+    │   ├── SHA256SUMS
+    │   ├── observed/
+    │   │   ├── train.jsonl         # 576 items
+    │   │   └── valid.jsonl         # 96 items
+    │   ├── augmented/
+    │   │   ├── train.jsonl         # 216 items
+    │   │   └── valid.jsonl         # 36 items
+    │   └── metadata/               # Enhance sample sources
+    │
+    └── operations/                 # Design operation decision-making
+        ├── README.md
+        ├── SHA256SUMS
+        ├── v02_parameters/
+        │   ├── sft.jsonl
+        │   └── dpo.jsonl
+        ├── v03_parameters/
+        │   ├── sft.jsonl
+        │   └── dpo.jsonl
+        └── v03_choice/
+            ├── sft.jsonl
+            └── dpo.jsonl
+```
+
+## METRICS3.1 Architecture
 
 ```
 METRICS3.1/
