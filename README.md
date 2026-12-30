@@ -10,7 +10,7 @@ METRICS3.1 aims to turn digital IC design data and engineering actions into trac
 - [From Archived Evidence to Agent Samples](#from-archived-evidence-to-agent-samples)
 - [Intended Deliverables](#intended-deliverables)
 - [Repository Structure](#repository-structure)
-- [METRICS3.1 Architecture](#metrics3.1-architecture)
+- [METRICS3.1 Architecture](#metrics31-architecture)
 - [Seven Record Types and Naming Conventions](#seven-record-types-and-naming-conventions)
 - [Stages and Collection Scope](#stages-and-collection-scope)
 - [Three Parsing Tools](#three-parsing-tools)
